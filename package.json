@@ -39,22 +39,22 @@
     "registry": "https://registry.npmjs.org/"
   },
   "scripts": {
-    "build": "vite build && tsc -b",
-    "start": "npm run build && node dist/cli.es.js",
+    "build": "vite build & tsc -b",
+    "start": "npm run build & node dist/cli.es.js",
     "test": "vitest",
     "coverage": "vitest run --coverage",
     "lint": "oxlint --type-aware --type-check",
-    "deploy-local": "(npm run package) && (npm install -g) && package-install-cmd",
-    "package": "npm run build && npm pack"
+    "deploy-local": "(npm run package) & (npm install -g) & package-install-cmd",
+    "package": "npm run build & npm pack"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "@vitest/coverage-v8": "^5.0.4",
-    "oxlint": "^1.87.0",
-    "oxlint-tsgolint": "^7.0.2004",
-    "typescript": "^7.0.2",
-    "vite": "8.3.4",
-    "vitest": "^5.0.4"
+    "@types/node": "^26.6.6",
+    "@vitest/coverage-v8": "^5.1.0",
+    "oxlint": "^1.93.0",
+    "oxlint-tsgolint": "^7.0.2007",
+    "typescript": "^7.1.0-beta",
+    "vite": "8.3.8",
+    "vitest": "^5.1.0"
   },
   "devEngines": {
     "runtime": {
